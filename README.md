@@ -1,4 +1,4 @@
-# Hi, I'm Zeynep 👋
+# Hi, I'm Zeynep
 
 **(bio)statistician and data scientist** working on environmental exposures and multi-omics data. I'm based in Bremen, Germany an Ankara, Türkiye.
 
