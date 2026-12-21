@@ -1,20 +1,20 @@
 # Hi, I'm Zeynep 👋
 
-**(Bio)statistician and data scientist** working on environmental exposures and multi-omics data. I'm based in Bremen, Germany.
+**(bio)statistician and data scientist** working on environmental exposures and multi-omics data. I'm based in Bremen, Germany an Ankara, Türkiye.
 
-- 🔬 Student assistant at **[BIPS – Leibniz Institute for Prevention Research and Epidemiology](https://www.leibniz-bips.de/)**. In the DataNord-HealthyPlanet project, I study how air pollution, green and blue space and temperature affect health. I link satellite-based exposure data to cohort participants and analyse them in R.
-- 🎓 MSc in Statistics at Hacettepe University, and visiting student in Medical Biometry and Biostatistics at the University of Bremen.
-- 💼 Earlier, I worked as a data scientist and analytical consultant (SAS / SAS Viya) and created data science learning content.
-- 🎨 Founder of **Zebu Digitals**, where I combine data, design and storytelling.
+🔬 Student assistant at **[BIPS – Leibniz Institute for Prevention Research and Epidemiology](https://www.leibniz-bips.de/)**. In the DataNord-HealthyPlanet project, I study how air pollution, green and blue space and temperature affect health. I link satellite-based exposure data to cohort participants and analyse them in R.
+🎓 MSc in Statistics at Hacettepe University, and visiting student in Medical Biometry and Biostatistics at the University of Bremen.
+💼 Earlier, I worked as a data scientist and analytical consultant (SAS / SAS Viya) and created data science learning content.
+🎨 Founder of **Zebu Digitals**, where I combine data, design and storytelling.
 
 ## 🎓 MSc Thesis
 
 **Comparison of Statistical Methods for Multi-Omics Data Integration**
 *Prediction of pathological lymph node involvement in head and neck squamous cell carcinoma*
 
-I compared elastic net, BlockForest and DIABLO for combining gene expression, DNA methylation and protein data with clinical information (TCGA, 299 patients). The design used repeated train–test splits with no information leakage, and the evaluation covered discrimination, calibration, feature stability and batch effects.
+I compared elastic net, BlockForest and DIABLO for combining gene expression, DNA methylation and protein data with clinical information (TCGA). The design used repeated train–test splits with no information leakage, and the evaluation covered discrimination, calibration, feature stability and batch effects.
 
-*Thesis in progress. The analysis code is available on request.*
+*The analysis code is available on request.*
 
 ## 🛠️ Skills
 
