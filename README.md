@@ -1,6 +1,6 @@
 # Hi, I'm Zeynep
 
-**(bio)statistician and data scientist** working on environmental exposures and multi-omics data. I'm based in Bremen, Germany an Ankara, Türkiye.
+**(bio)statistician and data scientist** working on environmental exposures and multi-omics data, based in Bremen, Germany and Ankara, Türkiye.
 
 🔬 Student assistant at **[BIPS – Leibniz Institute for Prevention Research and Epidemiology](https://www.leibniz-bips.de/)**. In the DataNord-HealthyPlanet project, I study how air pollution, green and blue space and temperature affect health. I link satellite-based exposure data to cohort participants and analyse them in R.
 🎓 MSc in Statistics at Hacettepe University, and visiting student in Medical Biometry and Biostatistics at the University of Bremen.
